@@ -1,0 +1,109 @@
+{
+  "runAt": "2026-05-27T13:44:50.612Z",
+  "importanceMAE": 0,
+  "heuristicHitRate": 1,
+  "haikuCallRate": 0,
+  "semanticPrecision": 0,
+  "semanticRecall": 0,
+  "retrievalRecallAt5": 0,
+  "retrievalMRR": 0,
+  "reflectionAvgUtility": 0,
+  "e2eMemoryUtilization": 0,
+  "suites": [
+    {
+      "suite": "Layer 1 — Importance Scoring",
+      "runAt": "2026-05-27T13:44:50.609Z",
+      "totalTests": 12,
+      "passed": 12,
+      "failed": 0,
+      "score": 1,
+      "results": [
+        {
+          "name": "heuristic:greeting: hi",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: ok",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: thanks",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 1
+        },
+        {
+          "name": "heuristic:trivial: yes",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: okay",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: lol",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: interview",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: internship",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: prefer",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: need/project",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short neutral: time",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.40 within ±0.05 of 0.4",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short neutral: joke",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.40 within ±0.05 of 0.4",
+          "durationMs": 0
+        }
+      ],
+      "costNote": "$0 — heuristic only"
+    }
+  ]
+}

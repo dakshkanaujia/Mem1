@@ -1,0 +1,254 @@
+{
+  "runAt": "2026-05-27T14:14:50.208Z",
+  "importanceMAE": 0,
+  "heuristicHitRate": 1,
+  "haikuCallRate": 0,
+  "semanticPrecision": 0.8611111111111112,
+  "semanticRecall": 1,
+  "retrievalRecallAt5": 0.89,
+  "retrievalMRR": 0.6666666666666666,
+  "reflectionAvgUtility": 0,
+  "e2eMemoryUtilization": 0,
+  "suites": [
+    {
+      "suite": "Layer 1 — Importance Scoring",
+      "runAt": "2026-05-27T14:10:01.179Z",
+      "totalTests": 15,
+      "passed": 14,
+      "failed": 1,
+      "score": 0.9444444444444444,
+      "results": [
+        {
+          "name": "heuristic:greeting: hi",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: ok",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: thanks",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: yes",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: okay",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:trivial: lol",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.10 within ±0.05 of 0.1",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: interview",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 1
+        },
+        {
+          "name": "heuristic:short+keyword: internship",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: prefer",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short+keyword: need/project",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.70 within ±0.05 of 0.7",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short neutral: time",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.40 within ±0.05 of 0.4",
+          "durationMs": 0
+        },
+        {
+          "name": "heuristic:short neutral: joke",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.40 within ±0.05 of 0.4",
+          "durationMs": 0
+        },
+        {
+          "name": "haiku:long: ML internship prep (should be high)",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.90 ≈ 0.85 (±0.15)",
+          "durationMs": 1637
+        },
+        {
+          "name": "haiku:long: explicit preference (should be high)",
+          "passed": false,
+          "score": 0.16666666666666663,
+          "details": "Score 0.50 expected 0.75 ±0.15",
+          "durationMs": 859
+        },
+        {
+          "name": "haiku:long: casual talk (should be low)",
+          "passed": true,
+          "score": 1,
+          "details": "Score 0.20 ≈ 0.2 (±0.2)",
+          "durationMs": 925
+        }
+      ],
+      "costNote": "~3 Haiku calls"
+    },
+    {
+      "suite": "Layer 2 — Semantic Extraction",
+      "runAt": "2026-05-27T14:11:10.254Z",
+      "totalTests": 9,
+      "passed": 9,
+      "failed": 0,
+      "score": 0.8611111111111112,
+      "results": [
+        {
+          "name": "semantic:explicit preference: code-first",
+          "passed": true,
+          "score": 0.75,
+          "details": "label=\"learning preference\" sim=0.50 conf=0.95",
+          "durationMs": 1226
+        },
+        {
+          "name": "semantic:explicit preference: concise",
+          "passed": true,
+          "score": 0.75,
+          "details": "label=\"preference\" sim=0.50 conf=0.95",
+          "durationMs": 1081
+        },
+        {
+          "name": "semantic:explicit goal: ML internship",
+          "passed": true,
+          "score": 0.75,
+          "details": "label=\"goal\" sim=0.50 conf=0.95",
+          "durationMs": 1174
+        },
+        {
+          "name": "semantic:stable trait: skill profile",
+          "passed": true,
+          "score": 0.75,
+          "details": "label=\"skill_self_assessment\" sim=0.50 conf=0.95",
+          "durationMs": 1279
+        },
+        {
+          "name": "semantic:explicit aversion: frontend",
+          "passed": true,
+          "score": 0.75,
+          "details": "label=\"career preference\" sim=0.50 conf=0.95",
+          "durationMs": 2195
+        },
+        {
+          "name": "semantic:casual question: weather",
+          "passed": true,
+          "score": 1,
+          "details": "Correctly not extracted",
+          "durationMs": 1510
+        },
+        {
+          "name": "semantic:knowledge question",
+          "passed": true,
+          "score": 1,
+          "details": "Correctly not extracted",
+          "durationMs": 1186
+        },
+        {
+          "name": "semantic:filler: acknowledgment",
+          "passed": true,
+          "score": 1,
+          "details": "Correctly not extracted",
+          "durationMs": 1157
+        },
+        {
+          "name": "semantic:task request: code",
+          "passed": true,
+          "score": 1,
+          "details": "Correctly not extracted",
+          "durationMs": 920
+        }
+      ],
+      "costNote": "~9 Haiku + 10 Gemini calls"
+    },
+    {
+      "suite": "Layer 3 — Retrieval Quality",
+      "runAt": "2026-05-27T14:14:06.348Z",
+      "totalTests": 3,
+      "passed": 3,
+      "failed": 0,
+      "score": 0.8333333333333334,
+      "results": [
+        {
+          "name": "retrieval:interview preparation query",
+          "passed": true,
+          "score": 0.9999999999999999,
+          "details": "Recall@5=1.00 MRR=1.00 forbidden=false",
+          "durationMs": 256
+        },
+        {
+          "name": "retrieval:ML concept explanation query",
+          "passed": true,
+          "score": 0.85,
+          "details": "Recall@5=1.00 MRR=0.50 forbidden=false",
+          "durationMs": 264
+        },
+        {
+          "name": "retrieval:user background query",
+          "passed": true,
+          "score": 0.6499999999999999,
+          "details": "Recall@5=0.67 MRR=0.50 forbidden=false",
+          "durationMs": 58886
+        }
+      ],
+      "costNote": "~3 Gemini embedding calls. No LLM calls."
+    },
+    {
+      "suite": "Layer 4 — E2E Agent Response",
+      "runAt": "2026-05-27T14:14:50.207Z",
+      "totalTests": 0,
+      "passed": 0,
+      "failed": 1,
+      "score": 0,
+      "results": [
+        {
+          "name": "suite-crash",
+          "passed": false,
+          "score": 0,
+          "details": "Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+          "durationMs": 0
+        }
+      ],
+      "costNote": "Crashed"
+    }
+  ]
+}
